@@ -1,0 +1,39 @@
+{
+    "Product_Specs": {
+        "description": "Flexible attributes linked to SKU",
+        "document_example": {
+            "_id": "ObjectId('65a1234567890abcdef12345')",
+            "sku": "LAP123",
+            "attributes": {
+                "Refresh Rate": "144Hz",
+                "RAM": "16GB DDR5",
+                "Storage": "1TB NVMe SSD",
+                "Screen Size": "15.6 inches",
+                "Processor": "Intel Core i7-13700H",
+                "Graphics": "NVIDIA RTX 4060"
+            },
+            "warranty_months": 24,
+            "in_box": [
+                "Laptop",
+                "Charger",
+                "Manual",
+                "Stickers"
+            ],
+            "last_updated": "ISODate('2026-02-28T10:00:00Z')"
+        }
+    },
+    "Reviews": {
+        "description": "User reviews for products",
+        "document_example": {
+            "_id": "ObjectId('65a9876543210fedcba98765')",
+            "sku": "LAP123",
+            "user_id": 105,
+            "rating": 5,
+            "headline": "Amazing performance!",
+            "comment": "The high refresh rate screen is totally worth it for gaming.",
+            "verified_purchase": true,
+            "helpful_votes": 12,
+            "created_at": "ISODate('2026-02-28T10:15:00Z')"
+        }
+    }
+}
